@@ -1,0 +1,1930 @@
+{
+  "ALL": {
+    "N": 312,
+    "live": 212,
+    "field_counts": {
+      "1": {
+        "PATIENT": 102,
+        "PUBLIC": 31,
+        "MULTIPLE": 32,
+        "STUDENT": 43,
+        "CLINICIAN": 91,
+        "RESEARCHER": 3,
+        "CAREGIVER": 10
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 54,
+        "TRIAGE_AND_SELF_ASSESSMENT": 8,
+        "PATIENT_EDUCATION": 57,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 54,
+        "LEARNER_TASK_ASSISTANCE": 14,
+        "RESEARCH_SUPPORT": 2,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 11,
+        "SKILLS_TRAINING_AND_SIMULATION": 36,
+        "CLINICAL_DOCUMENTATION": 29,
+        "MULTIPLE": 24,
+        "CARE_MANAGEMENT": 19,
+        "EDUCATIONAL_CONTENT_DEVELOPMENT": 2,
+        "SCHEMA_GAP": 2
+      },
+      "3": {
+        "DIRECT_RECIPIENT": 129,
+        "RESEARCH_ONLY": 100,
+        "MULTIPLE": 17,
+        "CLINICIAN_REVIEW_OR_DECISION": 65,
+        "AUTOMATED_ACTION": 1
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 205,
+        "MODEL_OR_COMPONENT": 34,
+        "MULTIPLE": 12,
+        "HUMAN_LLM_TEAM": 61
+      },
+      "5": {
+        "HUMAN_SAME_TASK": 20,
+        "ACTIVE_DIFFERENT_COMPONENTS": 39,
+        "NO_CONCURRENT_COMPARATOR": 30,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 103,
+        "MATCHED_NON_LLM": 12,
+        "MULTIPLE": 51,
+        "USUAL_OR_NO_INTERVENTION": 42,
+        "COMPONENT_CONFIGURATION": 15
+      },
+      "6": {
+        "RELEVANT": 291,
+        "NA": 18,
+        "NOT_RELEVANT": 2,
+        "PARTIALLY_RELEVANT": 1
+      },
+      "7": {
+        "HIGH": 98,
+        "PARTIAL": 88,
+        "NA": 31,
+        "LOW": 71,
+        "VARIABLE_ACROSS_COMPARISONS": 24
+      },
+      "8": {
+        "LIVE_WITHOUT_JOINT_HEALTH_EARLIER": 111,
+        "RESEARCH_OR_SHADOW": 100,
+        "LIVE_JOINT_HEALTH_EARLIER": 101
+      },
+      "9": {
+        "HUMAN_RESPONSE_ONLY": 92,
+        "OUTPUT_ONLY": 3,
+        "HEALTH_AND_DISTINCT_EARLIER_STAGE": 103,
+        "MULTIPLE_STAGES_WITHOUT_HEALTH": 82,
+        "NO_QUALIFYING_OUTCOME": 1,
+        "HEALTH_ONLY": 24,
+        "ACTION_ONLY": 7
+      },
+      "10": {
+        "MODEL_UNNAMED": 162,
+        "FAMILY_OR_PRODUCT_ONLY": 139,
+        "MULTIPLE_VERSIONS_TRACKED": 11
+      },
+      "11": {
+        "NOT_REPORTED": 86,
+        "BOUNDED_EXPOSURE": 130,
+        "OBJECTIVE_USE": 57,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 20,
+        "SELF_REPORTED_USE": 8,
+        "DELIVERY_ONLY": 11
+      },
+      "13": {
+        "NONE_IDENTIFIED": 204,
+        "IDENTIFIED": 108
+      },
+      "14": {
+        "NONE_IDENTIFIED": 204,
+        "OUTPUT": 40,
+        "ACTION": 42,
+        "STAGE_UNSPECIFIED": 14,
+        "INTERCEPTION": 7,
+        "PATIENT_HARM": 4,
+        "NON_CLINICAL_SYSTEM_EVENT": 1
+      },
+      "15": {
+        "NA": 204,
+        "EXPLICIT": 53,
+        "PARTIAL": 52,
+        "NOT_REPORTED": 3
+      },
+      "16": {
+        "NA": 204,
+        "IDENTIFIED": 96,
+        "NOT_REPORTED": 12
+      },
+      "17": {
+        "NA": 204,
+        "NOT_REPORTED": 88,
+        "YES": 20
+      },
+      "18": {
+        "NA": 204,
+        "IDENTIFIED": 108
+      },
+      "19": {
+        "NA": 204,
+        "YES": 105,
+        "NOT_REPORTED": 3
+      },
+      "20": {
+        "NA": 204,
+        "NOT_REPORTED": 24,
+        "DERIVABLE": 51,
+        "EXPLICIT": 33
+      },
+      "21": {
+        "YES": 61,
+        "NO": 145,
+        "NA": 106
+      },
+      "22": {
+        "NO": 197,
+        "NA": 106,
+        "YES": 9
+      },
+      "23": {
+        "NO": 180,
+        "YES": 26,
+        "NA": 106
+      },
+      "24": {
+        "NO": 129,
+        "NA": 106,
+        "YES": 77
+      },
+      "25": {
+        "NO": 185,
+        "YES": 21,
+        "NA": 106
+      },
+      "26": {
+        "NO": 198,
+        "YES": 8,
+        "NA": 106
+      },
+      "27": {
+        "NO": 169,
+        "NA": 106,
+        "YES": 37
+      },
+      "28": {
+        "NO": 184,
+        "YES": 22,
+        "NA": 106
+      },
+      "29": {
+        "NO": 231,
+        "YES": 81
+      },
+      "30": {
+        "NO": 268,
+        "YES": 44
+      },
+      "31": {
+        "NO": 241,
+        "YES": 71
+      },
+      "32": {
+        "NO": 205,
+        "YES": 107
+      },
+      "task_work": {
+        "NOT_IDENTIFIED": 230,
+        "PRESENT": 82
+      },
+      "specific_review": {
+        "NOT_IDENTIFIED": 288,
+        "PRESENT": 24
+      }
+    },
+    "field_member_counts": {
+      "1": {
+        "PATIENT": 126,
+        "PUBLIC": 36,
+        "CLINICIAN": 112,
+        "STUDENT": 47,
+        "RESEARCHER": 5,
+        "CAREGIVER": 19
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 66,
+        "TRIAGE_AND_SELF_ASSESSMENT": 10,
+        "PATIENT_EDUCATION": 66,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 61,
+        "LEARNER_TASK_ASSISTANCE": 15,
+        "RESEARCH_SUPPORT": 3,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 14,
+        "SKILLS_TRAINING_AND_SIMULATION": 37,
+        "CLINICAL_DOCUMENTATION": 35,
+        "CARE_MANAGEMENT": 26,
+        "EDUCATIONAL_CONTENT_DEVELOPMENT": 2,
+        "SCHEMA_GAP": 2
+      },
+      "3": {
+        "DIRECT_RECIPIENT": 142,
+        "RESEARCH_ONLY": 105,
+        "CLINICIAN_REVIEW_OR_DECISION": 80,
+        "AUTOMATED_ACTION": 1,
+        "SHADOW": 1
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 210,
+        "MODEL_OR_COMPONENT": 46,
+        "HUMAN_LLM_TEAM": 68
+      },
+      "5": {
+        "HUMAN_SAME_TASK": 43,
+        "ACTIVE_DIFFERENT_COMPONENTS": 58,
+        "NO_CONCURRENT_COMPARATOR": 30,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 125,
+        "MATCHED_NON_LLM": 17,
+        "COMPONENT_CONFIGURATION": 39,
+        "USUAL_OR_NO_INTERVENTION": 58
+      },
+      "7": {
+        "HIGH": 111,
+        "PARTIAL": 104,
+        "NA": 31,
+        "LOW": 87,
+        "VARIABLE_ACROSS_COMPARISONS": 3
+      },
+      "11": {
+        "NOT_REPORTED": 86,
+        "BOUNDED_EXPOSURE": 130,
+        "OBJECTIVE_USE": 57,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 20,
+        "SELF_REPORTED_USE": 8,
+        "DELIVERY_ONLY": 11
+      },
+      "13": {
+        "NONE_IDENTIFIED": 204,
+        "OUTPUT_ERROR_UNUSABLE": 61,
+        "CLINICAL_ACTION_ERROR": 43,
+        "SAFETY_TYPE_UNSPECIFIED": 16,
+        "HUMAN_INTERCEPTION": 8,
+        "TECHNICAL_DISRUPTION": 2,
+        "PATIENT_HARM": 4,
+        "PRIVACY_DATA_SECURITY": 1,
+        "BIAS_FAIRNESS": 3
+      },
+      "16": {
+        "NA": 204,
+        "REFERENCE_STANDARD": 51,
+        "NOT_REPORTED": 12,
+        "USER_REPORT": 17,
+        "CLINICAL_REVIEW_BLINDED": 43,
+        "CLINICAL_RECORD": 9,
+        "CLINICAL_REVIEW_UNBLINDED": 12,
+        "CLINICAL_REVIEW_BLINDING_UNSTATED": 11,
+        "SYSTEM_LOG": 3
+      },
+      "18": {
+        "NA": 204,
+        "MODEL": 54,
+        "TEAM": 56,
+        "SERVICE": 25
+      }
+    },
+    "named_model": 150,
+    "fixed_build": 0,
+    "actual_use_measurement": 85,
+    "objective_use": 57,
+    "objective_or_bounded": 187,
+    "task_work": 82,
+    "specific_review": 24,
+    "work_both": 15,
+    "work_any": 91,
+    "event_trials": 108,
+    "event_domains": {
+      "OUTPUT_ERROR_UNUSABLE": 61,
+      "CLINICAL_ACTION_ERROR": 43,
+      "SAFETY_TYPE_UNSPECIFIED": 16,
+      "HUMAN_INTERCEPTION": 8,
+      "TECHNICAL_DISRUPTION": 2,
+      "PATIENT_HARM": 4,
+      "PRIVACY_DATA_SECURITY": 1,
+      "BIAS_FAIRNESS": 3
+    },
+    "event_five_complete_any": 10,
+    "event_five_complete_all": 5,
+    "event_severity": 20,
+    "joint_health": 101,
+    "joint_service": 88,
+    "comparative": {
+      "N": 282,
+      "relevant": 280,
+      "relevance": {
+        "RELEVANT": 280,
+        "NA": 1,
+        "PARTIALLY_RELEVANT": 1
+      },
+      "contribution": {
+        "HIGH": 98,
+        "PARTIAL": 88,
+        "LOW": 71,
+        "NA": 1,
+        "VARIABLE_ACROSS_COMPARISONS": 24
+      }
+    },
+    "any_access": 173,
+    "patient_response_any": 133,
+    "unclear_cells": 0,
+    "trials_any_unclear": 0
+  },
+  "RESEARCH_OR_SHADOW": {
+    "N": 100,
+    "live": 0,
+    "field_counts": {
+      "1": {
+        "MULTIPLE": 7,
+        "STUDENT": 41,
+        "RESEARCHER": 2,
+        "PATIENT": 3,
+        "CLINICIAN": 38,
+        "CAREGIVER": 3,
+        "PUBLIC": 6
+      },
+      "2": {
+        "TRIAGE_AND_SELF_ASSESSMENT": 6,
+        "LEARNER_TASK_ASSISTANCE": 13,
+        "RESEARCH_SUPPORT": 2,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 1,
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 30,
+        "SKILLS_TRAINING_AND_SIMULATION": 34,
+        "PATIENT_EDUCATION": 7,
+        "EDUCATIONAL_CONTENT_DEVELOPMENT": 2,
+        "CLINICAL_DOCUMENTATION": 2,
+        "MULTIPLE": 2,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 1
+      },
+      "3": {
+        "RESEARCH_ONLY": 100
+      },
+      "4": {
+        "MODEL_OR_COMPONENT": 17,
+        "HUMAN_LLM_TEAM": 40,
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 36,
+        "MULTIPLE": 7
+      },
+      "5": {
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 37,
+        "MULTIPLE": 16,
+        "USUAL_OR_NO_INTERVENTION": 8,
+        "HUMAN_SAME_TASK": 8,
+        "COMPONENT_CONFIGURATION": 10,
+        "ACTIVE_DIFFERENT_COMPONENTS": 8,
+        "NO_CONCURRENT_COMPARATOR": 9,
+        "MATCHED_NON_LLM": 4
+      },
+      "6": {
+        "RELEVANT": 94,
+        "NA": 4,
+        "NOT_RELEVANT": 2
+      },
+      "7": {
+        "HIGH": 51,
+        "LOW": 13,
+        "PARTIAL": 22,
+        "NA": 9,
+        "VARIABLE_ACROSS_COMPARISONS": 5
+      },
+      "8": {
+        "RESEARCH_OR_SHADOW": 100
+      },
+      "9": {
+        "HUMAN_RESPONSE_ONLY": 67,
+        "HEALTH_AND_DISTINCT_EARLIER_STAGE": 2,
+        "MULTIPLE_STAGES_WITHOUT_HEALTH": 28,
+        "OUTPUT_ONLY": 2,
+        "ACTION_ONLY": 1
+      },
+      "10": {
+        "FAMILY_OR_PRODUCT_ONLY": 56,
+        "MODEL_UNNAMED": 39,
+        "MULTIPLE_VERSIONS_TRACKED": 5
+      },
+      "11": {
+        "BOUNDED_EXPOSURE": 66,
+        "NOT_REPORTED": 17,
+        "SELF_REPORTED_USE": 3,
+        "OBJECTIVE_USE": 12,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 2
+      },
+      "13": {
+        "IDENTIFIED": 37,
+        "NONE_IDENTIFIED": 63
+      },
+      "14": {
+        "ACTION": 27,
+        "STAGE_UNSPECIFIED": 1,
+        "OUTPUT": 9,
+        "NONE_IDENTIFIED": 63
+      },
+      "15": {
+        "PARTIAL": 12,
+        "NA": 63,
+        "EXPLICIT": 25
+      },
+      "16": {
+        "NOT_REPORTED": 2,
+        "IDENTIFIED": 35,
+        "NA": 63
+      },
+      "17": {
+        "NOT_REPORTED": 33,
+        "NA": 63,
+        "YES": 4
+      },
+      "18": {
+        "IDENTIFIED": 37,
+        "NA": 63
+      },
+      "19": {
+        "YES": 37,
+        "NA": 63
+      },
+      "20": {
+        "DERIVABLE": 22,
+        "NA": 63,
+        "EXPLICIT": 13,
+        "NOT_REPORTED": 2
+      },
+      "21": {
+        "NA": 86,
+        "NO": 5,
+        "YES": 9
+      },
+      "22": {
+        "NA": 86,
+        "NO": 12,
+        "YES": 2
+      },
+      "23": {
+        "NA": 86,
+        "NO": 12,
+        "YES": 2
+      },
+      "24": {
+        "NA": 86,
+        "YES": 3,
+        "NO": 11
+      },
+      "25": {
+        "NA": 86,
+        "NO": 13,
+        "YES": 1
+      },
+      "26": {
+        "NA": 86,
+        "NO": 14
+      },
+      "27": {
+        "NA": 86,
+        "YES": 5,
+        "NO": 9
+      },
+      "28": {
+        "NA": 86,
+        "NO": 12,
+        "YES": 2
+      },
+      "29": {
+        "NO": 89,
+        "YES": 11
+      },
+      "30": {
+        "NO": 91,
+        "YES": 9
+      },
+      "31": {
+        "NO": 82,
+        "YES": 18
+      },
+      "32": {
+        "NO": 81,
+        "YES": 19
+      },
+      "task_work": {
+        "NOT_IDENTIFIED": 67,
+        "PRESENT": 33
+      },
+      "specific_review": {
+        "NOT_IDENTIFIED": 95,
+        "PRESENT": 5
+      }
+    },
+    "field_member_counts": {
+      "1": {
+        "CLINICIAN": 45,
+        "STUDENT": 44,
+        "RESEARCHER": 3,
+        "PATIENT": 6,
+        "CAREGIVER": 3,
+        "PUBLIC": 6
+      },
+      "2": {
+        "TRIAGE_AND_SELF_ASSESSMENT": 6,
+        "LEARNER_TASK_ASSISTANCE": 14,
+        "RESEARCH_SUPPORT": 3,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 1,
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 31,
+        "SKILLS_TRAINING_AND_SIMULATION": 34,
+        "PATIENT_EDUCATION": 7,
+        "EDUCATIONAL_CONTENT_DEVELOPMENT": 2,
+        "CLINICAL_DOCUMENTATION": 2,
+        "CARE_MANAGEMENT": 1,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 1
+      },
+      "3": {
+        "RESEARCH_ONLY": 100
+      },
+      "4": {
+        "MODEL_OR_COMPONENT": 24,
+        "HUMAN_LLM_TEAM": 45,
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 38
+      },
+      "5": {
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 42,
+        "HUMAN_SAME_TASK": 21,
+        "COMPONENT_CONFIGURATION": 18,
+        "USUAL_OR_NO_INTERVENTION": 8,
+        "ACTIVE_DIFFERENT_COMPONENTS": 13,
+        "NO_CONCURRENT_COMPARATOR": 9,
+        "MATCHED_NON_LLM": 6
+      },
+      "7": {
+        "HIGH": 53,
+        "LOW": 14,
+        "PARTIAL": 23,
+        "NA": 9,
+        "VARIABLE_ACROSS_COMPARISONS": 3
+      },
+      "11": {
+        "BOUNDED_EXPOSURE": 66,
+        "NOT_REPORTED": 17,
+        "SELF_REPORTED_USE": 3,
+        "OBJECTIVE_USE": 12,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 2
+      },
+      "13": {
+        "CLINICAL_ACTION_ERROR": 27,
+        "SAFETY_TYPE_UNSPECIFIED": 1,
+        "OUTPUT_ERROR_UNUSABLE": 17,
+        "NONE_IDENTIFIED": 63,
+        "BIAS_FAIRNESS": 1
+      },
+      "16": {
+        "NOT_REPORTED": 2,
+        "USER_REPORT": 4,
+        "CLINICAL_REVIEW_BLINDED": 19,
+        "NA": 63,
+        "REFERENCE_STANDARD": 24,
+        "CLINICAL_RECORD": 1,
+        "CLINICAL_REVIEW_UNBLINDED": 1,
+        "CLINICAL_REVIEW_BLINDING_UNSTATED": 2
+      },
+      "18": {
+        "TEAM": 31,
+        "NA": 63,
+        "MODEL": 14,
+        "SERVICE": 1
+      }
+    },
+    "named_model": 61,
+    "fixed_build": 0,
+    "actual_use_measurement": 17,
+    "objective_use": 12,
+    "objective_or_bounded": 78,
+    "task_work": 33,
+    "specific_review": 5,
+    "work_both": 3,
+    "work_any": 35,
+    "event_trials": 37,
+    "event_domains": {
+      "CLINICAL_ACTION_ERROR": 27,
+      "SAFETY_TYPE_UNSPECIFIED": 1,
+      "OUTPUT_ERROR_UNUSABLE": 17,
+      "BIAS_FAIRNESS": 1
+    },
+    "event_five_complete_any": 1,
+    "event_five_complete_all": 0,
+    "event_severity": 4,
+    "joint_health": 0,
+    "joint_service": 0,
+    "comparative": {
+      "N": 91,
+      "relevant": 91,
+      "relevance": {
+        "RELEVANT": 91
+      },
+      "contribution": {
+        "HIGH": 51,
+        "LOW": 13,
+        "PARTIAL": 22,
+        "VARIABLE_ACROSS_COMPARISONS": 5
+      }
+    },
+    "any_access": 36,
+    "patient_response_any": 12,
+    "unclear_cells": 0,
+    "trials_any_unclear": 0
+  },
+  "LIVE_WITHOUT_JOINT_HEALTH_EARLIER": {
+    "N": 111,
+    "live": 111,
+    "field_counts": {
+      "1": {
+        "PATIENT": 49,
+        "PUBLIC": 14,
+        "CLINICIAN": 32,
+        "MULTIPLE": 9,
+        "STUDENT": 2,
+        "CAREGIVER": 4,
+        "RESEARCHER": 1
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 13,
+        "TRIAGE_AND_SELF_ASSESSMENT": 1,
+        "PATIENT_EDUCATION": 33,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 18,
+        "CLINICAL_DOCUMENTATION": 19,
+        "MULTIPLE": 13,
+        "CARE_MANAGEMENT": 9,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 3,
+        "SKILLS_TRAINING_AND_SIMULATION": 1,
+        "LEARNER_TASK_ASSISTANCE": 1
+      },
+      "3": {
+        "DIRECT_RECIPIENT": 62,
+        "CLINICIAN_REVIEW_OR_DECISION": 42,
+        "MULTIPLE": 7
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 81,
+        "MODEL_OR_COMPONENT": 13,
+        "HUMAN_LLM_TEAM": 16,
+        "MULTIPLE": 1
+      },
+      "5": {
+        "HUMAN_SAME_TASK": 7,
+        "ACTIVE_DIFFERENT_COMPONENTS": 15,
+        "NO_CONCURRENT_COMPARATOR": 9,
+        "MATCHED_NON_LLM": 5,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 32,
+        "USUAL_OR_NO_INTERVENTION": 17,
+        "MULTIPLE": 22,
+        "COMPONENT_CONFIGURATION": 4
+      },
+      "6": {
+        "RELEVANT": 105,
+        "NA": 6
+      },
+      "7": {
+        "HIGH": 29,
+        "PARTIAL": 31,
+        "NA": 10,
+        "LOW": 28,
+        "VARIABLE_ACROSS_COMPARISONS": 13
+      },
+      "8": {
+        "LIVE_WITHOUT_JOINT_HEALTH_EARLIER": 111
+      },
+      "9": {
+        "HUMAN_RESPONSE_ONLY": 25,
+        "OUTPUT_ONLY": 1,
+        "MULTIPLE_STAGES_WITHOUT_HEALTH": 54,
+        "NO_QUALIFYING_OUTCOME": 1,
+        "HEALTH_ONLY": 24,
+        "ACTION_ONLY": 6
+      },
+      "10": {
+        "MODEL_UNNAMED": 63,
+        "FAMILY_OR_PRODUCT_ONLY": 43,
+        "MULTIPLE_VERSIONS_TRACKED": 5
+      },
+      "11": {
+        "NOT_REPORTED": 37,
+        "BOUNDED_EXPOSURE": 45,
+        "OBJECTIVE_USE": 18,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 2,
+        "DELIVERY_ONLY": 8,
+        "SELF_REPORTED_USE": 1
+      },
+      "13": {
+        "NONE_IDENTIFIED": 72,
+        "IDENTIFIED": 39
+      },
+      "14": {
+        "NONE_IDENTIFIED": 72,
+        "OUTPUT": 21,
+        "ACTION": 9,
+        "INTERCEPTION": 7,
+        "STAGE_UNSPECIFIED": 2
+      },
+      "15": {
+        "NA": 72,
+        "EXPLICIT": 16,
+        "PARTIAL": 22,
+        "NOT_REPORTED": 1
+      },
+      "16": {
+        "NA": 72,
+        "IDENTIFIED": 38,
+        "NOT_REPORTED": 1
+      },
+      "17": {
+        "NA": 72,
+        "NOT_REPORTED": 31,
+        "YES": 8
+      },
+      "18": {
+        "NA": 72,
+        "IDENTIFIED": 39
+      },
+      "19": {
+        "NA": 72,
+        "YES": 38,
+        "NOT_REPORTED": 1
+      },
+      "20": {
+        "NA": 72,
+        "NOT_REPORTED": 10,
+        "DERIVABLE": 19,
+        "EXPLICIT": 10
+      },
+      "21": {
+        "YES": 34,
+        "NO": 63,
+        "NA": 14
+      },
+      "22": {
+        "NO": 94,
+        "NA": 14,
+        "YES": 3
+      },
+      "23": {
+        "NO": 83,
+        "YES": 14,
+        "NA": 14
+      },
+      "24": {
+        "NO": 65,
+        "YES": 32,
+        "NA": 14
+      },
+      "25": {
+        "NO": 86,
+        "YES": 11,
+        "NA": 14
+      },
+      "26": {
+        "NO": 90,
+        "YES": 7,
+        "NA": 14
+      },
+      "27": {
+        "NO": 83,
+        "NA": 14,
+        "YES": 14
+      },
+      "28": {
+        "NO": 90,
+        "YES": 7,
+        "NA": 14
+      },
+      "29": {
+        "NO": 82,
+        "YES": 29
+      },
+      "30": {
+        "NO": 93,
+        "YES": 18
+      },
+      "31": {
+        "NO": 85,
+        "YES": 26
+      },
+      "32": {
+        "NO": 65,
+        "YES": 46
+      },
+      "task_work": {
+        "NOT_IDENTIFIED": 82,
+        "PRESENT": 29
+      },
+      "specific_review": {
+        "NOT_IDENTIFIED": 95,
+        "PRESENT": 16
+      }
+    },
+    "field_member_counts": {
+      "1": {
+        "PATIENT": 57,
+        "PUBLIC": 14,
+        "CLINICIAN": 38,
+        "RESEARCHER": 2,
+        "STUDENT": 3,
+        "CAREGIVER": 6
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 22,
+        "TRIAGE_AND_SELF_ASSESSMENT": 3,
+        "PATIENT_EDUCATION": 37,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 20,
+        "CLINICAL_DOCUMENTATION": 25,
+        "CARE_MANAGEMENT": 9,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 6,
+        "SKILLS_TRAINING_AND_SIMULATION": 2,
+        "LEARNER_TASK_ASSISTANCE": 1
+      },
+      "3": {
+        "DIRECT_RECIPIENT": 68,
+        "CLINICIAN_REVIEW_OR_DECISION": 48,
+        "RESEARCH_ONLY": 2
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 81,
+        "MODEL_OR_COMPONENT": 14,
+        "HUMAN_LLM_TEAM": 17
+      },
+      "5": {
+        "HUMAN_SAME_TASK": 14,
+        "ACTIVE_DIFFERENT_COMPONENTS": 23,
+        "NO_CONCURRENT_COMPARATOR": 9,
+        "MATCHED_NON_LLM": 6,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 44,
+        "USUAL_OR_NO_INTERVENTION": 24,
+        "COMPONENT_CONFIGURATION": 15
+      },
+      "7": {
+        "HIGH": 36,
+        "PARTIAL": 41,
+        "NA": 10,
+        "LOW": 38
+      },
+      "11": {
+        "NOT_REPORTED": 37,
+        "BOUNDED_EXPOSURE": 45,
+        "OBJECTIVE_USE": 18,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 2,
+        "DELIVERY_ONLY": 8,
+        "SELF_REPORTED_USE": 1
+      },
+      "13": {
+        "NONE_IDENTIFIED": 72,
+        "OUTPUT_ERROR_UNUSABLE": 31,
+        "CLINICAL_ACTION_ERROR": 9,
+        "HUMAN_INTERCEPTION": 8,
+        "SAFETY_TYPE_UNSPECIFIED": 2,
+        "BIAS_FAIRNESS": 1
+      },
+      "16": {
+        "NA": 72,
+        "REFERENCE_STANDARD": 16,
+        "CLINICAL_REVIEW_BLINDED": 18,
+        "CLINICAL_RECORD": 2,
+        "CLINICAL_REVIEW_UNBLINDED": 9,
+        "USER_REPORT": 6,
+        "CLINICAL_REVIEW_BLINDING_UNSTATED": 6,
+        "NOT_REPORTED": 1
+      },
+      "18": {
+        "NA": 72,
+        "MODEL": 28,
+        "SERVICE": 4,
+        "TEAM": 19
+      }
+    },
+    "named_model": 48,
+    "fixed_build": 0,
+    "actual_use_measurement": 21,
+    "objective_use": 18,
+    "objective_or_bounded": 63,
+    "task_work": 29,
+    "specific_review": 16,
+    "work_both": 11,
+    "work_any": 34,
+    "event_trials": 39,
+    "event_domains": {
+      "OUTPUT_ERROR_UNUSABLE": 31,
+      "CLINICAL_ACTION_ERROR": 9,
+      "HUMAN_INTERCEPTION": 8,
+      "SAFETY_TYPE_UNSPECIFIED": 2,
+      "BIAS_FAIRNESS": 1
+    },
+    "event_five_complete_any": 5,
+    "event_five_complete_all": 2,
+    "event_severity": 8,
+    "joint_health": 0,
+    "joint_service": 0,
+    "comparative": {
+      "N": 102,
+      "relevant": 101,
+      "relevance": {
+        "RELEVANT": 101,
+        "NA": 1
+      },
+      "contribution": {
+        "HIGH": 29,
+        "PARTIAL": 31,
+        "LOW": 28,
+        "NA": 1,
+        "VARIABLE_ACROSS_COMPARISONS": 13
+      }
+    },
+    "any_access": 69,
+    "patient_response_any": 57,
+    "unclear_cells": 0,
+    "trials_any_unclear": 0
+  },
+  "LIVE_JOINT_HEALTH_EARLIER": {
+    "N": 101,
+    "live": 101,
+    "field_counts": {
+      "1": {
+        "CLINICIAN": 21,
+        "PATIENT": 50,
+        "MULTIPLE": 16,
+        "PUBLIC": 11,
+        "CAREGIVER": 3
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 11,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 35,
+        "CLINICAL_DOCUMENTATION": 8,
+        "PATIENT_EDUCATION": 17,
+        "TRIAGE_AND_SELF_ASSESSMENT": 1,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 7,
+        "CARE_MANAGEMENT": 10,
+        "SKILLS_TRAINING_AND_SIMULATION": 1,
+        "MULTIPLE": 9,
+        "SCHEMA_GAP": 2
+      },
+      "3": {
+        "MULTIPLE": 10,
+        "DIRECT_RECIPIENT": 67,
+        "CLINICIAN_REVIEW_OR_DECISION": 23,
+        "AUTOMATED_ACTION": 1
+      },
+      "4": {
+        "MULTIPLE": 4,
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 88,
+        "MODEL_OR_COMPONENT": 4,
+        "HUMAN_LLM_TEAM": 5
+      },
+      "5": {
+        "MULTIPLE": 13,
+        "USUAL_OR_NO_INTERVENTION": 17,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 34,
+        "ACTIVE_DIFFERENT_COMPONENTS": 16,
+        "NO_CONCURRENT_COMPARATOR": 12,
+        "COMPONENT_CONFIGURATION": 1,
+        "HUMAN_SAME_TASK": 5,
+        "MATCHED_NON_LLM": 3
+      },
+      "6": {
+        "RELEVANT": 92,
+        "NA": 8,
+        "PARTIALLY_RELEVANT": 1
+      },
+      "7": {
+        "HIGH": 18,
+        "LOW": 30,
+        "PARTIAL": 35,
+        "VARIABLE_ACROSS_COMPARISONS": 6,
+        "NA": 12
+      },
+      "8": {
+        "LIVE_JOINT_HEALTH_EARLIER": 101
+      },
+      "9": {
+        "HEALTH_AND_DISTINCT_EARLIER_STAGE": 101
+      },
+      "10": {
+        "FAMILY_OR_PRODUCT_ONLY": 40,
+        "MODEL_UNNAMED": 60,
+        "MULTIPLE_VERSIONS_TRACKED": 1
+      },
+      "11": {
+        "NOT_REPORTED": 32,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 16,
+        "BOUNDED_EXPOSURE": 19,
+        "OBJECTIVE_USE": 27,
+        "SELF_REPORTED_USE": 4,
+        "DELIVERY_ONLY": 3
+      },
+      "13": {
+        "NONE_IDENTIFIED": 69,
+        "IDENTIFIED": 32
+      },
+      "14": {
+        "NONE_IDENTIFIED": 69,
+        "STAGE_UNSPECIFIED": 11,
+        "ACTION": 6,
+        "OUTPUT": 10,
+        "PATIENT_HARM": 4,
+        "NON_CLINICAL_SYSTEM_EVENT": 1
+      },
+      "15": {
+        "NA": 69,
+        "PARTIAL": 18,
+        "EXPLICIT": 12,
+        "NOT_REPORTED": 2
+      },
+      "16": {
+        "NA": 69,
+        "IDENTIFIED": 23,
+        "NOT_REPORTED": 9
+      },
+      "17": {
+        "NA": 69,
+        "NOT_REPORTED": 24,
+        "YES": 8
+      },
+      "18": {
+        "NA": 69,
+        "IDENTIFIED": 32
+      },
+      "19": {
+        "NA": 69,
+        "YES": 30,
+        "NOT_REPORTED": 2
+      },
+      "20": {
+        "NA": 69,
+        "DERIVABLE": 10,
+        "EXPLICIT": 10,
+        "NOT_REPORTED": 12
+      },
+      "21": {
+        "NO": 77,
+        "YES": 18,
+        "NA": 6
+      },
+      "22": {
+        "NO": 91,
+        "YES": 4,
+        "NA": 6
+      },
+      "23": {
+        "NO": 85,
+        "YES": 10,
+        "NA": 6
+      },
+      "24": {
+        "NO": 53,
+        "YES": 42,
+        "NA": 6
+      },
+      "25": {
+        "NO": 86,
+        "YES": 9,
+        "NA": 6
+      },
+      "26": {
+        "NO": 94,
+        "NA": 6,
+        "YES": 1
+      },
+      "27": {
+        "NO": 77,
+        "YES": 18,
+        "NA": 6
+      },
+      "28": {
+        "NO": 82,
+        "YES": 13,
+        "NA": 6
+      },
+      "29": {
+        "NO": 60,
+        "YES": 41
+      },
+      "30": {
+        "NO": 84,
+        "YES": 17
+      },
+      "31": {
+        "NO": 74,
+        "YES": 27
+      },
+      "32": {
+        "NO": 59,
+        "YES": 42
+      },
+      "task_work": {
+        "NOT_IDENTIFIED": 81,
+        "PRESENT": 20
+      },
+      "specific_review": {
+        "NOT_IDENTIFIED": 98,
+        "PRESENT": 3
+      }
+    },
+    "field_member_counts": {
+      "1": {
+        "CLINICIAN": 29,
+        "PATIENT": 63,
+        "PUBLIC": 16,
+        "CAREGIVER": 10
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 13,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 40,
+        "CLINICAL_DOCUMENTATION": 8,
+        "PATIENT_EDUCATION": 22,
+        "TRIAGE_AND_SELF_ASSESSMENT": 1,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 7,
+        "CARE_MANAGEMENT": 16,
+        "SKILLS_TRAINING_AND_SIMULATION": 1,
+        "SCHEMA_GAP": 2
+      },
+      "3": {
+        "CLINICIAN_REVIEW_OR_DECISION": 32,
+        "RESEARCH_ONLY": 3,
+        "DIRECT_RECIPIENT": 74,
+        "AUTOMATED_ACTION": 1,
+        "SHADOW": 1
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 91,
+        "MODEL_OR_COMPONENT": 8,
+        "HUMAN_LLM_TEAM": 6
+      },
+      "5": {
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 39,
+        "HUMAN_SAME_TASK": 8,
+        "COMPONENT_CONFIGURATION": 6,
+        "USUAL_OR_NO_INTERVENTION": 26,
+        "ACTIVE_DIFFERENT_COMPONENTS": 22,
+        "NO_CONCURRENT_COMPARATOR": 12,
+        "MATCHED_NON_LLM": 5
+      },
+      "7": {
+        "HIGH": 22,
+        "LOW": 35,
+        "PARTIAL": 40,
+        "NA": 12
+      },
+      "11": {
+        "NOT_REPORTED": 32,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 16,
+        "BOUNDED_EXPOSURE": 19,
+        "OBJECTIVE_USE": 27,
+        "SELF_REPORTED_USE": 4,
+        "DELIVERY_ONLY": 3
+      },
+      "13": {
+        "NONE_IDENTIFIED": 69,
+        "SAFETY_TYPE_UNSPECIFIED": 13,
+        "CLINICAL_ACTION_ERROR": 7,
+        "OUTPUT_ERROR_UNUSABLE": 13,
+        "TECHNICAL_DISRUPTION": 2,
+        "PATIENT_HARM": 4,
+        "PRIVACY_DATA_SECURITY": 1,
+        "BIAS_FAIRNESS": 1
+      },
+      "16": {
+        "NA": 69,
+        "USER_REPORT": 7,
+        "CLINICAL_RECORD": 6,
+        "REFERENCE_STANDARD": 11,
+        "NOT_REPORTED": 9,
+        "CLINICAL_REVIEW_UNBLINDED": 2,
+        "CLINICAL_REVIEW_BLINDED": 6,
+        "SYSTEM_LOG": 3,
+        "CLINICAL_REVIEW_BLINDING_UNSTATED": 3
+      },
+      "18": {
+        "NA": 69,
+        "SERVICE": 20,
+        "TEAM": 6,
+        "MODEL": 12
+      }
+    },
+    "named_model": 41,
+    "fixed_build": 0,
+    "actual_use_measurement": 47,
+    "objective_use": 27,
+    "objective_or_bounded": 46,
+    "task_work": 20,
+    "specific_review": 3,
+    "work_both": 1,
+    "work_any": 22,
+    "event_trials": 32,
+    "event_domains": {
+      "SAFETY_TYPE_UNSPECIFIED": 13,
+      "CLINICAL_ACTION_ERROR": 7,
+      "OUTPUT_ERROR_UNUSABLE": 13,
+      "TECHNICAL_DISRUPTION": 2,
+      "PATIENT_HARM": 4,
+      "PRIVACY_DATA_SECURITY": 1,
+      "BIAS_FAIRNESS": 1
+    },
+    "event_five_complete_any": 4,
+    "event_five_complete_all": 3,
+    "event_severity": 8,
+    "joint_health": 101,
+    "joint_service": 88,
+    "comparative": {
+      "N": 89,
+      "relevant": 88,
+      "relevance": {
+        "RELEVANT": 88,
+        "PARTIALLY_RELEVANT": 1
+      },
+      "contribution": {
+        "HIGH": 18,
+        "LOW": 30,
+        "PARTIAL": 35,
+        "VARIABLE_ACROSS_COMPARISONS": 6
+      }
+    },
+    "any_access": 68,
+    "patient_response_any": 64,
+    "unclear_cells": 0,
+    "trials_any_unclear": 0
+  },
+  "UNCLEAR": {
+    "N": 0,
+    "live": 0,
+    "field_counts": {
+      "1": {},
+      "2": {},
+      "3": {},
+      "4": {},
+      "5": {},
+      "6": {},
+      "7": {},
+      "8": {},
+      "9": {},
+      "10": {},
+      "11": {},
+      "13": {},
+      "14": {},
+      "15": {},
+      "16": {},
+      "17": {},
+      "18": {},
+      "19": {},
+      "20": {},
+      "21": {},
+      "22": {},
+      "23": {},
+      "24": {},
+      "25": {},
+      "26": {},
+      "27": {},
+      "28": {},
+      "29": {},
+      "30": {},
+      "31": {},
+      "32": {},
+      "task_work": {},
+      "specific_review": {}
+    },
+    "field_member_counts": {
+      "1": {},
+      "2": {},
+      "3": {},
+      "4": {},
+      "5": {},
+      "7": {},
+      "11": {},
+      "13": {},
+      "16": {},
+      "18": {}
+    },
+    "named_model": 0,
+    "fixed_build": 0,
+    "actual_use_measurement": 0,
+    "objective_use": 0,
+    "objective_or_bounded": 0,
+    "task_work": 0,
+    "specific_review": 0,
+    "work_both": 0,
+    "work_any": 0,
+    "event_trials": 0,
+    "event_domains": {},
+    "event_five_complete_any": 0,
+    "event_five_complete_all": 0,
+    "event_severity": 0,
+    "joint_health": 0,
+    "joint_service": 0,
+    "comparative": {
+      "N": 0,
+      "relevant": 0,
+      "relevance": {},
+      "contribution": {}
+    },
+    "any_access": 0,
+    "patient_response_any": 0,
+    "unclear_cells": 0,
+    "trials_any_unclear": 0
+  },
+  "PURE_DIRECT_RECIPIENT": {
+    "N": 129,
+    "live": 129,
+    "field_counts": {
+      "1": {
+        "PATIENT": 87,
+        "PUBLIC": 25,
+        "MULTIPLE": 9,
+        "STUDENT": 1,
+        "CAREGIVER": 5,
+        "RESEARCHER": 1,
+        "CLINICIAN": 1
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 3,
+        "TRIAGE_AND_SELF_ASSESSMENT": 1,
+        "PATIENT_EDUCATION": 39,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 48,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 7,
+        "CARE_MANAGEMENT": 16,
+        "MULTIPLE": 11,
+        "SKILLS_TRAINING_AND_SIMULATION": 1,
+        "CLINICAL_DOCUMENTATION": 1,
+        "SCHEMA_GAP": 2
+      },
+      "3": {
+        "DIRECT_RECIPIENT": 129
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 115,
+        "MODEL_OR_COMPONENT": 13,
+        "HUMAN_LLM_TEAM": 1
+      },
+      "5": {
+        "HUMAN_SAME_TASK": 7,
+        "ACTIVE_DIFFERENT_COMPONENTS": 27,
+        "NO_CONCURRENT_COMPARATOR": 17,
+        "MATCHED_NON_LLM": 8,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 21,
+        "USUAL_OR_NO_INTERVENTION": 27,
+        "MULTIPLE": 19,
+        "COMPONENT_CONFIGURATION": 3
+      },
+      "6": {
+        "RELEVANT": 117,
+        "NA": 12
+      },
+      "7": {
+        "HIGH": 11,
+        "PARTIAL": 41,
+        "NA": 17,
+        "LOW": 47,
+        "VARIABLE_ACROSS_COMPARISONS": 13
+      },
+      "8": {
+        "LIVE_WITHOUT_JOINT_HEALTH_EARLIER": 62,
+        "LIVE_JOINT_HEALTH_EARLIER": 67
+      },
+      "9": {
+        "HUMAN_RESPONSE_ONLY": 20,
+        "OUTPUT_ONLY": 1,
+        "MULTIPLE_STAGES_WITHOUT_HEALTH": 21,
+        "HEALTH_AND_DISTINCT_EARLIER_STAGE": 67,
+        "HEALTH_ONLY": 17,
+        "ACTION_ONLY": 3
+      },
+      "10": {
+        "MODEL_UNNAMED": 82,
+        "FAMILY_OR_PRODUCT_ONLY": 46,
+        "MULTIPLE_VERSIONS_TRACKED": 1
+      },
+      "11": {
+        "NOT_REPORTED": 46,
+        "BOUNDED_EXPOSURE": 38,
+        "OBJECTIVE_USE": 28,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 12,
+        "SELF_REPORTED_USE": 3,
+        "DELIVERY_ONLY": 2
+      },
+      "13": {
+        "NONE_IDENTIFIED": 102,
+        "IDENTIFIED": 27
+      },
+      "14": {
+        "NONE_IDENTIFIED": 102,
+        "OUTPUT": 13,
+        "STAGE_UNSPECIFIED": 10,
+        "INTERCEPTION": 2,
+        "PATIENT_HARM": 1,
+        "NON_CLINICAL_SYSTEM_EVENT": 1
+      },
+      "15": {
+        "NA": 102,
+        "EXPLICIT": 4,
+        "PARTIAL": 20,
+        "NOT_REPORTED": 3
+      },
+      "16": {
+        "NA": 102,
+        "IDENTIFIED": 19,
+        "NOT_REPORTED": 8
+      },
+      "17": {
+        "NA": 102,
+        "NOT_REPORTED": 23,
+        "YES": 4
+      },
+      "18": {
+        "NA": 102,
+        "IDENTIFIED": 27
+      },
+      "19": {
+        "NA": 102,
+        "YES": 25,
+        "NOT_REPORTED": 2
+      },
+      "20": {
+        "NA": 102,
+        "NOT_REPORTED": 14,
+        "DERIVABLE": 8,
+        "EXPLICIT": 5
+      },
+      "21": {
+        "YES": 37,
+        "NO": 92
+      },
+      "22": {
+        "NO": 124,
+        "YES": 5
+      },
+      "23": {
+        "NO": 114,
+        "YES": 15
+      },
+      "24": {
+        "NO": 80,
+        "YES": 49
+      },
+      "25": {
+        "NO": 117,
+        "YES": 12
+      },
+      "26": {
+        "NO": 122,
+        "YES": 7
+      },
+      "27": {
+        "NO": 107,
+        "YES": 22
+      },
+      "28": {
+        "NO": 113,
+        "YES": 16
+      },
+      "29": {
+        "NO": 73,
+        "YES": 56
+      },
+      "30": {
+        "NO": 99,
+        "YES": 30
+      },
+      "31": {
+        "NO": 88,
+        "YES": 41
+      },
+      "32": {
+        "NO": 58,
+        "YES": 71
+      },
+      "task_work": {
+        "NOT_IDENTIFIED": 118,
+        "PRESENT": 11
+      },
+      "specific_review": {
+        "NOT_IDENTIFIED": 127,
+        "PRESENT": 2
+      }
+    },
+    "field_member_counts": {
+      "1": {
+        "PATIENT": 93,
+        "PUBLIC": 29,
+        "CLINICIAN": 3,
+        "CAREGIVER": 12,
+        "STUDENT": 1,
+        "RESEARCHER": 1
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 5,
+        "TRIAGE_AND_SELF_ASSESSMENT": 3,
+        "PATIENT_EDUCATION": 46,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 53,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 8,
+        "CARE_MANAGEMENT": 21,
+        "SKILLS_TRAINING_AND_SIMULATION": 1,
+        "CLINICAL_DOCUMENTATION": 2,
+        "SCHEMA_GAP": 2
+      },
+      "3": {
+        "DIRECT_RECIPIENT": 129
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 115,
+        "MODEL_OR_COMPONENT": 13,
+        "HUMAN_LLM_TEAM": 1
+      },
+      "5": {
+        "HUMAN_SAME_TASK": 10,
+        "ACTIVE_DIFFERENT_COMPONENTS": 39,
+        "NO_CONCURRENT_COMPARATOR": 17,
+        "MATCHED_NON_LLM": 11,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 26,
+        "USUAL_OR_NO_INTERVENTION": 39,
+        "COMPONENT_CONFIGURATION": 11
+      },
+      "7": {
+        "HIGH": 18,
+        "PARTIAL": 52,
+        "NA": 17,
+        "LOW": 58
+      },
+      "11": {
+        "NOT_REPORTED": 46,
+        "BOUNDED_EXPOSURE": 38,
+        "OBJECTIVE_USE": 28,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 12,
+        "SELF_REPORTED_USE": 3,
+        "DELIVERY_ONLY": 2
+      },
+      "13": {
+        "NONE_IDENTIFIED": 102,
+        "OUTPUT_ERROR_UNUSABLE": 16,
+        "SAFETY_TYPE_UNSPECIFIED": 12,
+        "HUMAN_INTERCEPTION": 2,
+        "PRIVACY_DATA_SECURITY": 1,
+        "PATIENT_HARM": 1,
+        "TECHNICAL_DISRUPTION": 1
+      },
+      "16": {
+        "NA": 102,
+        "REFERENCE_STANDARD": 3,
+        "CLINICAL_REVIEW_BLINDED": 2,
+        "USER_REPORT": 7,
+        "CLINICAL_REVIEW_UNBLINDED": 5,
+        "NOT_REPORTED": 8,
+        "CLINICAL_REVIEW_BLINDING_UNSTATED": 4,
+        "SYSTEM_LOG": 2
+      },
+      "18": {
+        "NA": 102,
+        "MODEL": 16,
+        "SERVICE": 14,
+        "TEAM": 2
+      }
+    },
+    "named_model": 47,
+    "fixed_build": 0,
+    "actual_use_measurement": 43,
+    "objective_use": 28,
+    "objective_or_bounded": 66,
+    "task_work": 11,
+    "specific_review": 2,
+    "work_both": 2,
+    "work_any": 11,
+    "event_trials": 27,
+    "event_domains": {
+      "OUTPUT_ERROR_UNUSABLE": 16,
+      "SAFETY_TYPE_UNSPECIFIED": 12,
+      "HUMAN_INTERCEPTION": 2,
+      "PRIVACY_DATA_SECURITY": 1,
+      "PATIENT_HARM": 1,
+      "TECHNICAL_DISRUPTION": 1
+    },
+    "event_five_complete_any": 1,
+    "event_five_complete_all": 1,
+    "event_severity": 4,
+    "joint_health": 67,
+    "joint_service": 63,
+    "comparative": {
+      "N": 112,
+      "relevant": 112,
+      "relevance": {
+        "RELEVANT": 112
+      },
+      "contribution": {
+        "HIGH": 11,
+        "PARTIAL": 41,
+        "LOW": 47,
+        "VARIABLE_ACROSS_COMPARISONS": 13
+      }
+    },
+    "any_access": 107,
+    "patient_response_any": 85,
+    "unclear_cells": 0,
+    "trials_any_unclear": 0
+  },
+  "ANY_DIRECT_RECIPIENT": {
+    "N": 142,
+    "live": 142,
+    "field_counts": {
+      "1": {
+        "PATIENT": 88,
+        "PUBLIC": 25,
+        "MULTIPLE": 21,
+        "STUDENT": 1,
+        "CAREGIVER": 5,
+        "RESEARCHER": 1,
+        "CLINICIAN": 1
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 4,
+        "TRIAGE_AND_SELF_ASSESSMENT": 2,
+        "PATIENT_EDUCATION": 40,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 49,
+        "MULTIPLE": 18,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 7,
+        "CARE_MANAGEMENT": 18,
+        "SKILLS_TRAINING_AND_SIMULATION": 1,
+        "CLINICAL_DOCUMENTATION": 1,
+        "SCHEMA_GAP": 2
+      },
+      "3": {
+        "DIRECT_RECIPIENT": 129,
+        "MULTIPLE": 13
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 127,
+        "MODEL_OR_COMPONENT": 14,
+        "HUMAN_LLM_TEAM": 1
+      },
+      "5": {
+        "HUMAN_SAME_TASK": 8,
+        "ACTIVE_DIFFERENT_COMPONENTS": 27,
+        "NO_CONCURRENT_COMPARATOR": 18,
+        "MATCHED_NON_LLM": 8,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 23,
+        "USUAL_OR_NO_INTERVENTION": 30,
+        "MULTIPLE": 24,
+        "COMPONENT_CONFIGURATION": 4
+      },
+      "6": {
+        "RELEVANT": 129,
+        "NA": 13
+      },
+      "7": {
+        "HIGH": 14,
+        "PARTIAL": 44,
+        "NA": 18,
+        "LOW": 50,
+        "VARIABLE_ACROSS_COMPARISONS": 16
+      },
+      "8": {
+        "LIVE_WITHOUT_JOINT_HEALTH_EARLIER": 68,
+        "LIVE_JOINT_HEALTH_EARLIER": 74
+      },
+      "9": {
+        "HUMAN_RESPONSE_ONLY": 21,
+        "OUTPUT_ONLY": 1,
+        "MULTIPLE_STAGES_WITHOUT_HEALTH": 26,
+        "HEALTH_AND_DISTINCT_EARLIER_STAGE": 74,
+        "HEALTH_ONLY": 17,
+        "ACTION_ONLY": 3
+      },
+      "10": {
+        "MODEL_UNNAMED": 88,
+        "FAMILY_OR_PRODUCT_ONLY": 52,
+        "MULTIPLE_VERSIONS_TRACKED": 2
+      },
+      "11": {
+        "NOT_REPORTED": 48,
+        "BOUNDED_EXPOSURE": 43,
+        "OBJECTIVE_USE": 33,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 13,
+        "SELF_REPORTED_USE": 3,
+        "DELIVERY_ONLY": 2
+      },
+      "13": {
+        "NONE_IDENTIFIED": 109,
+        "IDENTIFIED": 33
+      },
+      "14": {
+        "NONE_IDENTIFIED": 109,
+        "OUTPUT": 17,
+        "STAGE_UNSPECIFIED": 10,
+        "ACTION": 2,
+        "INTERCEPTION": 2,
+        "PATIENT_HARM": 1,
+        "NON_CLINICAL_SYSTEM_EVENT": 1
+      },
+      "15": {
+        "NA": 109,
+        "EXPLICIT": 8,
+        "PARTIAL": 22,
+        "NOT_REPORTED": 3
+      },
+      "16": {
+        "NA": 109,
+        "IDENTIFIED": 25,
+        "NOT_REPORTED": 8
+      },
+      "17": {
+        "NA": 109,
+        "NOT_REPORTED": 28,
+        "YES": 5
+      },
+      "18": {
+        "NA": 109,
+        "IDENTIFIED": 33
+      },
+      "19": {
+        "NA": 109,
+        "YES": 31,
+        "NOT_REPORTED": 2
+      },
+      "20": {
+        "NA": 109,
+        "NOT_REPORTED": 15,
+        "DERIVABLE": 13,
+        "EXPLICIT": 5
+      },
+      "21": {
+        "YES": 40,
+        "NO": 102
+      },
+      "22": {
+        "NO": 136,
+        "YES": 6
+      },
+      "23": {
+        "NO": 125,
+        "YES": 17
+      },
+      "24": {
+        "NO": 86,
+        "YES": 56
+      },
+      "25": {
+        "NO": 129,
+        "YES": 13
+      },
+      "26": {
+        "NO": 134,
+        "YES": 8
+      },
+      "27": {
+        "NO": 117,
+        "YES": 25
+      },
+      "28": {
+        "NO": 123,
+        "YES": 19
+      },
+      "29": {
+        "NO": 81,
+        "YES": 61
+      },
+      "30": {
+        "NO": 109,
+        "YES": 33
+      },
+      "31": {
+        "NO": 94,
+        "YES": 48
+      },
+      "32": {
+        "NO": 67,
+        "YES": 75
+      },
+      "task_work": {
+        "NOT_IDENTIFIED": 128,
+        "PRESENT": 14
+      },
+      "specific_review": {
+        "NOT_IDENTIFIED": 140,
+        "PRESENT": 2
+      }
+    },
+    "field_member_counts": {
+      "1": {
+        "PATIENT": 106,
+        "PUBLIC": 30,
+        "RESEARCHER": 2,
+        "CLINICIAN": 13,
+        "CAREGIVER": 12,
+        "STUDENT": 1
+      },
+      "2": {
+        "DIAGNOSIS_AND_TREATMENT_DECISIONS": 12,
+        "TRIAGE_AND_SELF_ASSESSMENT": 4,
+        "PATIENT_EDUCATION": 49,
+        "COUNSELING_AND_PSYCHOSOCIAL_SUPPORT": 56,
+        "CARE_COMMUNICATION_AND_ADMINISTRATION": 10,
+        "CARE_MANAGEMENT": 24,
+        "SKILLS_TRAINING_AND_SIMULATION": 1,
+        "CLINICAL_DOCUMENTATION": 3,
+        "SCHEMA_GAP": 2
+      },
+      "3": {
+        "DIRECT_RECIPIENT": 142,
+        "RESEARCH_ONLY": 2,
+        "CLINICIAN_REVIEW_OR_DECISION": 11
+      },
+      "4": {
+        "LLM_ENABLED_SERVICE_OR_SYSTEM": 127,
+        "MODEL_OR_COMPONENT": 14,
+        "HUMAN_LLM_TEAM": 1
+      },
+      "5": {
+        "HUMAN_SAME_TASK": 14,
+        "ACTIVE_DIFFERENT_COMPONENTS": 40,
+        "NO_CONCURRENT_COMPARATOR": 18,
+        "MATCHED_NON_LLM": 11,
+        "AUGMENTED_VS_UNASSISTED_WORKFLOW": 32,
+        "USUAL_OR_NO_INTERVENTION": 43,
+        "COMPONENT_CONFIGURATION": 13
+      },
+      "7": {
+        "HIGH": 22,
+        "PARTIAL": 58,
+        "NA": 18,
+        "LOW": 63
+      },
+      "11": {
+        "NOT_REPORTED": 48,
+        "BOUNDED_EXPOSURE": 43,
+        "OBJECTIVE_USE": 33,
+        "USE_MEASURED_METHOD_UNSPECIFIED": 13,
+        "SELF_REPORTED_USE": 3,
+        "DELIVERY_ONLY": 2
+      },
+      "13": {
+        "NONE_IDENTIFIED": 109,
+        "OUTPUT_ERROR_UNUSABLE": 20,
+        "SAFETY_TYPE_UNSPECIFIED": 12,
+        "CLINICAL_ACTION_ERROR": 2,
+        "HUMAN_INTERCEPTION": 2,
+        "PRIVACY_DATA_SECURITY": 1,
+        "BIAS_FAIRNESS": 1,
+        "PATIENT_HARM": 1,
+        "TECHNICAL_DISRUPTION": 1
+      },
+      "16": {
+        "NA": 109,
+        "REFERENCE_STANDARD": 7,
+        "CLINICAL_REVIEW_BLINDED": 4,
+        "USER_REPORT": 8,
+        "CLINICAL_REVIEW_UNBLINDED": 5,
+        "CLINICAL_RECORD": 1,
+        "NOT_REPORTED": 8,
+        "CLINICAL_REVIEW_BLINDING_UNSTATED": 4,
+        "SYSTEM_LOG": 2
+      },
+      "18": {
+        "NA": 109,
+        "MODEL": 20,
+        "SERVICE": 15,
+        "TEAM": 3
+      }
+    },
+    "named_model": 54,
+    "fixed_build": 0,
+    "actual_use_measurement": 49,
+    "objective_use": 33,
+    "objective_or_bounded": 76,
+    "task_work": 14,
+    "specific_review": 2,
+    "work_both": 2,
+    "work_any": 14,
+    "event_trials": 33,
+    "event_domains": {
+      "OUTPUT_ERROR_UNUSABLE": 20,
+      "SAFETY_TYPE_UNSPECIFIED": 12,
+      "CLINICAL_ACTION_ERROR": 2,
+      "HUMAN_INTERCEPTION": 2,
+      "PRIVACY_DATA_SECURITY": 1,
+      "BIAS_FAIRNESS": 1,
+      "PATIENT_HARM": 1,
+      "TECHNICAL_DISRUPTION": 1
+    },
+    "event_five_complete_any": 1,
+    "event_five_complete_all": 1,
+    "event_severity": 5,
+    "joint_health": 74,
+    "joint_service": 70,
+    "comparative": {
+      "N": 124,
+      "relevant": 124,
+      "relevance": {
+        "RELEVANT": 124
+      },
+      "contribution": {
+        "HIGH": 14,
+        "PARTIAL": 44,
+        "LOW": 50,
+        "VARIABLE_ACROSS_COMPARISONS": 16
+      }
+    },
+    "any_access": 117,
+    "patient_response_any": 94,
+    "unclear_cells": 0,
+    "trials_any_unclear": 0
+  }
+}

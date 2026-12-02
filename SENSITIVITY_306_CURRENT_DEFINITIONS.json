@@ -1,0 +1,176 @@
+{
+  "excluded_six": [
+    "NCT06459128",
+    "NCT07336888",
+    "NCT07401459",
+    "NCT07615621",
+    "NCT07626736",
+    "NCT07728136"
+  ],
+  "source": "/Users/jakeluolocal/Documents/1-projects/编程_code_projects/2026-好研究方向分析/studies/HAPR-2026-005_llm_trial_registry_landscape/revision_jcts_2026_11_07/sensitivity_six_2026_11_12/six_semantic_decisions.json",
+  "source_sha256": "4c72c53c28a43752debbac1c5c43c6894cac7ce78ff562b724f139d312cd223d",
+  "comparisons": [
+    {
+      "group": "ALL",
+      "metric": "live",
+      "n306": 207,
+      "d306": 306,
+      "n312": 212,
+      "d312": 312,
+      "percentage_point_change": 0.3016591251885359
+    },
+    {
+      "group": "ALL",
+      "metric": "joint_health",
+      "n306": 97,
+      "d306": 306,
+      "n312": 101,
+      "d312": 312,
+      "percentage_point_change": 0.6724484665661095
+    },
+    {
+      "group": "ALL",
+      "metric": "named_model",
+      "n306": 149,
+      "d306": 306,
+      "n312": 150,
+      "d312": 312,
+      "percentage_point_change": -0.6158873805932572
+    },
+    {
+      "group": "ALL",
+      "metric": "actual_use_measurement",
+      "n306": 82,
+      "d306": 306,
+      "n312": 85,
+      "d312": 312,
+      "percentage_point_change": 0.4462041226747111
+    },
+    {
+      "group": "ALL",
+      "metric": "objective_or_bounded",
+      "n306": 184,
+      "d306": 306,
+      "n312": 187,
+      "d312": 312,
+      "percentage_point_change": -0.19482151835092765
+    },
+    {
+      "group": "ALL",
+      "metric": "task_work",
+      "n306": 80,
+      "d306": 306,
+      "n312": 82,
+      "d312": 312,
+      "percentage_point_change": 0.13826043237807895
+    },
+    {
+      "group": "ALL",
+      "metric": "specific_review",
+      "n306": 23,
+      "d306": 306,
+      "n312": 24,
+      "d312": 312,
+      "percentage_point_change": 0.17596782302664682
+    },
+    {
+      "group": "ALL",
+      "metric": "event_trials",
+      "n306": 105,
+      "d306": 306,
+      "n312": 108,
+      "d312": 312,
+      "percentage_point_change": 0.3016591251885359
+    },
+    {
+      "group": "ALL",
+      "metric": "any_access",
+      "n306": 171,
+      "d306": 306,
+      "n312": 173,
+      "d312": 312,
+      "percentage_point_change": -0.4336349924585221
+    },
+    {
+      "group": "LIVE_JOINT_HEALTH_EARLIER",
+      "metric": "joint_service",
+      "n306": 85,
+      "d306": 97,
+      "n312": 88,
+      "d312": 101,
+      "percentage_point_change": -0.5001531080943096
+    },
+    {
+      "group": "LIVE_JOINT_HEALTH_EARLIER",
+      "metric": "named_model",
+      "n306": 40,
+      "d306": 97,
+      "n312": 41,
+      "d312": 101,
+      "percentage_point_change": -0.6430539961212673
+    },
+    {
+      "group": "LIVE_JOINT_HEALTH_EARLIER",
+      "metric": "actual_use_measurement",
+      "n306": 45,
+      "d306": 97,
+      "n312": 47,
+      "d312": 101,
+      "percentage_point_change": 0.14290088802695067
+    },
+    {
+      "group": "LIVE_JOINT_HEALTH_EARLIER",
+      "metric": "objective_or_bounded",
+      "n306": 44,
+      "d306": 97,
+      "n312": 46,
+      "d312": 101,
+      "percentage_point_change": 0.18372971317749887
+    },
+    {
+      "group": "LIVE_JOINT_HEALTH_EARLIER",
+      "metric": "task_work",
+      "n306": 19,
+      "d306": 97,
+      "n312": 20,
+      "d312": 101,
+      "percentage_point_change": 0.2143513320404189
+    },
+    {
+      "group": "LIVE_JOINT_HEALTH_EARLIER",
+      "metric": "specific_review",
+      "n306": 2,
+      "d306": 97,
+      "n312": 3,
+      "d312": 101,
+      "percentage_point_change": 0.9084413595998777
+    },
+    {
+      "group": "LIVE_JOINT_HEALTH_EARLIER",
+      "metric": "event_trials",
+      "n306": 30,
+      "d306": 97,
+      "n312": 32,
+      "d312": 101,
+      "percentage_point_change": 0.7553332652852909
+    },
+    {
+      "group": "PURE_DIRECT_RECIPIENT",
+      "metric": "any_access",
+      "n306": 105,
+      "d306": 127,
+      "n312": 107,
+      "d312": 129,
+      "percentage_point_change": 0.26857107977781425
+    },
+    {
+      "group": "PURE_DIRECT_RECIPIENT",
+      "metric": "patient_response_any",
+      "n306": 83,
+      "d306": 127,
+      "n312": 85,
+      "d312": 129,
+      "percentage_point_change": 0.5371421595556285
+    }
+  ]
+}
